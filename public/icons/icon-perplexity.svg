@@ -1,0 +1,8 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" rx="36" fill="#0d1117"/>
+  <!-- Stylized P letterform -->
+  <rect x="58" y="42" width="12" height="116" rx="6" fill="white"/>
+  <path d="M70 42 L116 42 Q148 42 148 78 Q148 114 116 114 L70 114 Z" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Dot accent -->
+  <circle cx="145" cy="155" r="10" fill="white" opacity="0.7"/>
+</svg>

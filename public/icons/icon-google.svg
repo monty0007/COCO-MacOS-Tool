@@ -1,0 +1,10 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" rx="36" fill="#111"/>
+  <!-- Google G shape -->
+  <path d="M160 100 L105 100 L105 115 L144 115 Q138 138 118 148 Q99 158 80 152 Q55 143 47 118 Q39 93 52 71 Q65 49 90 44 Q112 39 130 52 L141 41 Q119 24 91 28 Q58 33 40 60 Q22 87 28 120 Q34 153 62 169 Q90 185 120 177 Q148 169 161 144 Q172 122 170 100 Z" fill="white"/>
+  <!-- Sparkle top-right -->
+  <line x1="154" y1="46" x2="154" y2="58" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <line x1="148" y1="52" x2="160" y2="52" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <line x1="150" y1="48" x2="158" y2="56" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+  <line x1="158" y1="48" x2="150" y2="56" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+</svg>
